@@ -53,17 +53,9 @@ Outside development, I enjoy photography and going on photowalks.
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=solasas&bg_color=0B0B0F&color=F1EBDD&line=FF4B1F&point=FFFFFF&area=true&area_color=35140D&hide_border=true" alt="GitHub Activity Graph" />
 
-<br/>
-
-<img src="https://raw.githubusercontent.com/solasas/solasas/output/github-snake-dark.svg" alt="GitHub Contribution Snake" />
 
 </div>
-
----
-
-<div align="center">
 
 
 </div>
