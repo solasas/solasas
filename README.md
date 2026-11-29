@@ -1,6 +1,5 @@
  <div align="center">
 
-<img src="./assets/sashank-logo.png" width="100%" alt="Sashank Solasa" />
 
 <br/>
 
