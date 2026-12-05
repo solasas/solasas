@@ -22,17 +22,6 @@
 
 </div>
 
----
-
-### About
-
-I'm a Computer Science undergraduate at **VIT-AP University**, interested in building backend systems and AI-powered applications.
-
-I primarily work with Java and Spring Boot, and enjoy exploring distributed systems, system design, and agentic AI.
-
-Outside development, I enjoy photography and going on photowalks.
-
----
 
 ### Tech Stack
 
